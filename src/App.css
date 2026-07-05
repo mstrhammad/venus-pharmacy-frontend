@@ -1,0 +1,37 @@
+.input {
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+  padding-right: 20px;
+  border: navy;
+  outline: none;
+}
+.header {
+  background-color: #031a29;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-home {
+  margin-left: 60px;
+}
+
+/* .btn:hover {
+  background-color: #cbb26a;
+  color: white;
+} */
+
+.droplogo {
+  width: 44px;
+}
+
+.navlogo {
+  width: 30px;
+}
+.logoutbtn {
+  color: red;
+  cursor: pointer;
+  font-size: 18px;
+}

@@ -1,0 +1,26 @@
+.custom-navbar-bg {
+  background-color: #031a29;
+}
+.nav-link {
+  color: white;
+}
+.navbar-brand {
+  color: white;
+}
+.nav-link:hover {
+  color: #cbb26a;
+}
+.nav-item {
+  color: whitesmoke;
+}
+.container-fluid {
+  margin-bottom: -10px;
+  margin-top: -10px;
+}
+.navbar-brand:hover {
+  color: #cbb26a;
+}
+.logout {
+  margin-left: 200%;
+  margin-bottom: 500%;
+}

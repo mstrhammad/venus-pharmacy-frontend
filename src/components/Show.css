@@ -1,0 +1,132 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+th {
+  border: 1px solid #031a29;
+
+  text-align: left;
+}
+td {
+  border: 1px solid #cbb26a;
+  padding: 4px;
+  text-align: left;
+  background-color: #031a29;
+  color: rgb(255, 255, 255);
+}
+
+th {
+  background-color: #cbb26a;
+  font-weight: bold;
+}
+
+/* Alternate row background color */
+tr:nth-child(even) {
+  background-color: #6d2269;
+}
+/* .dltbtn {
+  background-color: #f44336;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.editbtn {
+  background-color: #4caf50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+} */
+/* .editbtn:hover {
+  background-color: #00ff15;
+}
+.dltbtn:hover {
+  background-color: #fd0000;
+} */
+.showbtn {
+  width: 1px;
+}
+
+.totalmed {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 3px;
+}
+.total-med {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.showmed {
+  margin-top: 10px;
+  display: inline-block;
+  color: #ba9630;
+}
+.search {
+  margin-bottom: 20px;
+}
+.search1 {
+  width: 100%;
+  height: 40px;
+  border: #031a29;
+  border-radius: 5px;
+  padding-left: 15px;
+  outline: none;
+  text-transform: capitalize;
+}
+
+.colored-numbers {
+  color: rgb(96, 141, 238);
+  margin-left: 10px;
+  margin-top: -13px;
+  justify-content: space-between;
+}
+.showtable-container {
+  color: #031a29;
+  height: 410px;
+  overflow-y: auto;
+}
+
+.delbtn {
+  width: 2px;
+}
+.faRemove {
+  color: red;
+  cursor: pointer;
+  font-size: 24px;
+  width: 30px;
+}
+.tdbutton {
+  border: none;
+  cursor: pointer;
+}
+.showtable-container::-webkit-scrollbar {
+  width: 14px;
+}
+
+.showtable-container::-webkit-scrollbar-thumb {
+  background-color: #ba9630;
+  border-radius: 5px;
+}
+
+.showtable-container::-webkit-scrollbar-track {
+  background-color: #cbb26a;
+}
+.show-emptydata {
+  background-color: #031a29;
+  height: 320px;
+  text-align: center;
+}
+.sale-txt {
+  color: #031a29;
+}
+.show-name {
+  width: 70%;
+}
+.show-mg {
+  width: 10%;
+}

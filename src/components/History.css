@@ -1,0 +1,22 @@
+.history-grid {
+  display: flex;
+  justify-content: center;
+
+  gap: 20px;
+  cursor: pointer;
+}
+.history-container {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.history-purchase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40vh;
+}
+.history-sale {
+  width: 40vh;
+}

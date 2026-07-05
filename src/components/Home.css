@@ -1,0 +1,267 @@
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 80px;
+}
+
+.home-container {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  cursor: pointer;
+}
+
+.container1 {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  cursor: pointer;
+}
+
+/* .add {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 25%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.show {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 25%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.purchase {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 25%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.sale {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 25%;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.available {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 18.5%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.history {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 18.5%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.graph {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 18.5%;
+  height: 140px;
+  margin-right: 40px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.temp {
+  background-color: #ba9630;
+  color: white;
+  border-radius: 30px;
+  width: 18.5%;
+  height: 140px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.add:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.show:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.purchase:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.sale:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.available:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.history:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.graph:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.temp:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+} */
+
+.add {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.show {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.purchase {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.sale {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.available {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.history {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.graph {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.temp {
+  background-color: #ffffff;
+  color: #031a29;
+  border: 6.5px solid #ba9630;
+  border-radius: 30px;
+  height: 140px;
+  height: 140px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 50px;
+}
+.add:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.show:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.purchase:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.sale:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.available:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.history:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.graph:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+.temp:hover {
+  background-color: #cbb26a;
+  color: rgb(255, 255, 255);
+}
+
+.innercontainer {
+  padding: 10px 150px;
+}

@@ -1,0 +1,34 @@
+/* .sale-colored-numbers {
+  color: rgb(96, 141, 238);
+  margin-left: 10px;
+  margin-top: -13px;
+  justify-content: space-between;
+}
+.sale-total-med {
+  display: flex;
+  justify-content: center;
+} */
+
+.total-colored-numbers {
+  color: rgb(96, 141, 238);
+  margin-left: 10px;
+  margin-top: -13px;
+  margin-right: 50px;
+}
+.avail-txt {
+  color: #031a29;
+}
+.delbtn {
+  color: #031a29;
+}
+.avail-name {
+  width: 60%;
+  text-transform: capitalize;
+}
+.avail-qty {
+  width: 10%;
+}
+.mg {
+  margin-left: 10px;
+  color: #28a745;
+}

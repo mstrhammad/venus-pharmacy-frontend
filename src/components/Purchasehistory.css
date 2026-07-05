@@ -1,0 +1,6 @@
+.backward {
+  display: flex;
+  margin-right: 5px;
+  margin-top: 8px;
+  cursor: pointer;
+}

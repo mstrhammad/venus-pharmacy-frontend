@@ -1,0 +1,59 @@
+.additem {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.btn {
+  width: 30%;
+  height: 40px;
+  outline: none;
+  border: none;
+}
+
+.addtext {
+  margin-left: 30px;
+  margin-top: 20px;
+  display: inline-block;
+  color: #ba9630;
+}
+.adderror {
+  color: red;
+
+  font-size: 20px;
+
+  text-align: center;
+  margin-top: 10px;
+}
+.sucess {
+  color: rgb(15, 156, 69);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 10px;
+}
+.input {
+  width: 30%;
+  height: 40px;
+  outline: none;
+  padding-left: 15px;
+  text-transform: capitalize;
+}
+.inputs-txt {
+  display: flex;
+  margin-right: 42vh;
+  margin-bottom: 5px;
+  color: #cbb26a;
+}
+.inputs-mgtxt {
+  display: flex;
+  margin-right: 45vh;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  color: #cbb26a;
+}
+.inputs-pricetxt {
+  display: flex;
+  margin-right: 43vh;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  color: #cbb26a;
+}
