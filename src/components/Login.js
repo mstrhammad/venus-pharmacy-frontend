@@ -94,7 +94,7 @@ export default function Login() {
                 {error && <div className="adderror">Please Fill Form</div>}
                 {addsucess && <div className="sucess">Login Sucessfully</div>}
               </div>
-              <p className="login-hint">Email & Password: test@123.com / test123</p>
+              <p className="login-hint">Email & Password: mstrhammad0321@gmail.com / mstrhammad0321</p>
             </form>
           </div>
         </div>
